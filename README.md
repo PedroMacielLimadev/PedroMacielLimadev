@@ -18,9 +18,10 @@ Construindo software simples, organizado e bem documentado, do front-end ao back
 
 Sou estudante de **Engenharia de Software** com foco em desenvolvimento **Full Stack**. Gosto de transformar problemas reais em aplicações funcionais, com código limpo e documentação clara.
 
-- Objetivo: conquistar uma vaga de estágio em desenvolvimento Full Stack
-- Estudando: arquitetura de software, testes automatizados e cloud
-- Interesse: contribuir com projetos open source
+- Objetivo: conquistar uma vaga de estágio em desenvolvimento Full Stack, onde eu possa aprender com times experientes e entregar valor desde cedo
+- Em evolução: construção de APIs, interfaces web responsivas, modelagem de bancos de dados e versionamento com Git
+- Estudando: arquitetura de software, testes automatizados, boas práticas de código limpo e cloud
+- Interesse: contribuir com projetos open source e trabalhar em equipe com metodologias ágeis
 
 ---
 
